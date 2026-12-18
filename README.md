@@ -1,0 +1,44 @@
+# AI company template
+
+Run your work like a small company of AI agents — and keep it in **your own files**, so you can move to any AI (Claude Code, Codex, Qwen Code, Gemini CLI…) in a minute.
+
+> From the talk *“My AI company: one boss, many departments — and how I move it to another AI”* (AI meetup, Alibaba, Shenzhen, Dec 2026).
+
+## 5 steps (one evening)
+
+1. **One folder = your headquarters.** Use this template (green button *Use this template* → make it **private**).
+2. **Fill `AGENTS.md`** — who you are, your rules, how agents should talk to you. Every AI reads it.
+3. **One status file per area** of your life or business in `departments/` (copy `_example.md`).
+4. **Private GitHub repo + commits.** Tell your agent: *“after every change — update the status file and commit.”*
+5. **One boss.** Open your AI in this folder and talk only to the Chief of Staff. You talk, it writes.
+
+## Moving to another AI
+
+Open the same folder in the new tool and say:
+
+```
+Read this repo. What should I do today?
+```
+
+`CLAUDE.md`, `QWEN.md` and `GEMINI.md` all point to `AGENTS.md`, so every tool gets the same rules.
+
+## What moves and what doesn't
+
+- ✅ Everything in this folder (rules, status files, history) — it's just text + git.
+- ✅ Local agent tools keep their own data on your computer too (for Claude Code: `~/.claude/` — rules, skills, chat history, memory).
+- ❌ Chats on websites (claude.ai, chatgpt.com) stay with the service — export only.
+
+## Safety
+
+- Keep the repo **private**.
+- **Never** put passwords, API keys or tokens here (`.gitignore` blocks the usual files).
+- Money and messages: agents prepare, you say “yes”.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `AGENTS.md` | Company rules for any AI |
+| `NOW.md` | This week: what's urgent |
+| `inbox.md` | Raw notes you drop on the fly |
+| `departments/*.md` | One status file per department |
