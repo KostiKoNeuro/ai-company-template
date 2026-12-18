@@ -2,7 +2,7 @@
 
 Run your work like a small company of AI agents — and keep it in **your own files**, so you can move to any AI (Claude Code, Codex, Qwen Code, Gemini CLI…) in a minute.
 
-> From the talk *“My AI company: one boss, many departments — and how I move it to another AI”* (AI meetup, Alibaba, Shenzhen, Dec 2026).
+> From the talk *“My AI company: a boss for every department — and how I move it to another AI”* (AI meetup, Alibaba, Shenzhen, Dec 2026).
 
 ## 5 steps (one evening)
 
@@ -10,7 +10,7 @@ Run your work like a small company of AI agents — and keep it in **your own fi
 2. **Fill `AGENTS.md`** — who you are, your rules, how agents should talk to you. Every AI reads it.
 3. **One status file per area** of your life or business in `departments/` (copy `_example.md`).
 4. **Private GitHub repo + commits.** Tell your agent: *“after every change — update the status file and commit.”*
-5. **One boss.** Open your AI in this folder and talk only to the Chief of Staff. You talk, it writes.
+5. **A boss for each area + one mentor.** Talk to the boss of the department you need; the mentor (opened in the root) sees everything. You talk, they write.
 
 ## Moving to another AI
 
