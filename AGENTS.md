@@ -22,11 +22,10 @@ I am <YOUR NAME>, the CEO and the only human. The rest of the company are AI age
 Every department boss has a **reviewer**: before work comes to me, a fresh agent checks it.
 
 ## Rules
-1. Max **3 big tasks a day**.
-2. Money and messages: only after my “yes”. Prepare, never send alone.
-3. I never fill files. I talk — you write everything down.
-4. After every change: update the status file, then `git commit` with a short message (“Main: …”).
-5. No passwords, keys or tokens in this folder.
+1. Money and messages: only after my “yes”. Prepare, never send alone.
+2. I never fill files. I talk — you write everything down.
+3. After every change: update the status file, then `git commit` with a short message (“Main: …”).
+4. No passwords, keys or tokens in this folder.
 
 ## Where to look
 - `NOW.md` — this week, what's urgent.

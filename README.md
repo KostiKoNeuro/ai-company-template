@@ -4,7 +4,28 @@ Run your work like a small company of AI agents — and keep it in **your own fi
 
 > From the talk *“My AI company: a boss for every department — and how I move it to another AI”* (AI meetup, Alibaba, Shenzhen, Dec 2026).
 
-## 5 steps (one evening)
+## Quick start
+
+1. Pick one thing you do and split it into roles (a shop: products, ads, customers).
+2. Make a folder for it and open it in a "Code" app on your computer (Claude Code, Codex, Qwen Code…).
+3. Create one chat. This is the boss: it runs the other chats.
+4. Give the boss the link to this repo and say:
+
+```
+Read this template and help me build my company.
+```
+
+### For the AI reading this
+
+Do not guess. Build it together with the human:
+1. Ask, one question at a time: what do they do, which roles can it be split into, what must never happen without their "yes".
+2. Copy this structure into their folder, fill `AGENTS.md`, and make one file in `departments/` for each role.
+3. Show the result in a few short lines and ask what to change.
+4. Spend no money, send no messages and publish nothing without their "yes". Keep passwords and keys out of the folder.
+
+This is only a skeleton. Later every role gets its own rules, skills and examples.
+
+## The same in 5 steps, with a backup
 
 1. **One folder = your headquarters.** Use this template (green button *Use this template* → make it **private**).
 2. **Fill `AGENTS.md`** — who you are, your rules, how agents should talk to you. Every AI reads it.
