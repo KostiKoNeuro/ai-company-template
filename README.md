@@ -1,5 +1,7 @@
 # AI company template
 
+**📺 My YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 Run your work like a small company of AI agents — and keep it in **your own files**, so you can move to any AI (Claude Code, Codex, Qwen Code, Gemini CLI…) in a minute.
 
 > From the talk *“My AI company: a boss for every department — and how I move it to another AI”* (AI meetup, Alibaba, Shenzhen, Dec 2026).
